@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FRAMEZERO — Киношный AI Видеопродакшн | Портфолио</title>
+  <meta name="description" content="Создаём киношное AI-видео под ключ: реклама брендов и товаров, вирусные Reels 9:16, музыкальные и аниме-клипы, дикторская озвучка и саунд-дизайн." />
+  <meta property="og:title" content="FRAMEZERO — Киношный AI Видеопродакшн" />
+  <meta property="og:description" content="Реклама брендов, вирусные Reels со сломом 4-й стены, люкс-предметка и аниме-клипы уровня коммерческого продакшна." />
+  <meta property="og:image" content="media/posters/og_preview.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07080B" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle cinematic film grain layer -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="На главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="brandName">FRAMEZERO</span>
+          <span class="brand-sub" data-bind="brandTagline">AI VIDEO PRODUCTION</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#work">Портфолио</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#pricing">Цены</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="btn btn-primary btn-sm js-tg-cta" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.5-1.7-1.4-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.6c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l2.7-14.3z"/></svg>
+          <span>Telegram</span>
+        </a>
+        <button class="burger-btn" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#work">Портфолио</a>
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#pricing">Цены</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="btn btn-primary js-tg-cta" target="_blank" rel="noopener">Написать в Telegram</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- FULL-BLEED CINEMA HERO -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline poster="media/posters/poster_apex.jpg">
+          <source src="media/previews/hero_reel.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="status-pill reveal">
+          <span class="status-dot"></span>
+          <span data-bind="cityOrLabel">ОТКРЫТ К ЗАКАЗАМ · 2026</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span id="hero-l1">Киношное AI-видео,</span>
+          <span class="text-accent" id="hero-accent">которое продаёт</span>
+          <span id="hero-l2">и останавливает скролл</span>
+        </h1>
+
+        <p class="hero-subtitle reveal" id="hero-subtitle"></p>
+
+        <div class="hero-cta-row reveal">
+          <a href="#work" class="btn btn-primary btn-lg">
+            <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+            <span id="hero-cta-1">Смотреть кейсы</span>
+          </a>
+          <a href="#" class="btn btn-glass btn-lg js-tg-cta" target="_blank" rel="noopener">
+            <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.5-1.7-1.4-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.6c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l2.7-14.3z"/></svg>
+            <span id="hero-cta-2">Обсудить проект в Telegram</span>
+          </a>
+        </div>
+
+        <div class="hero-specs reveal" id="hero-specs"></div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SHOWCASE -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">01 / ИЗБРАННЫЕ РАБОТЫ</span>
+            <h2 class="section-title">Портфолио кейсов</h2>
+          </div>
+          <p class="section-desc">Наведите на карточку для живого превью или нажмите, чтобы открыть полный ролик в Full HD со звуком.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="filter-bar" role="tablist" aria-label="Фильтр проектов">
+          <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">Все работы <span class="count" id="all-count">11</span></button>
+          <button class="filter-pill" data-filter="ai" role="tab" aria-selected="false">AI-видео <span class="count" id="ai-count">5</span></button>
+          <button class="filter-pill" data-filter="montage" role="tab" aria-selected="false">Монтаж Shorts <span class="count" id="montage-count">6</span></button>
+          <button class="filter-pill" data-filter="commercial" role="tab" aria-selected="false">Реклама и кино</button>
+          <button class="filter-pill" data-filter="reels" role="tab" aria-selected="false">AI Reels 9:16</button>
+          <button class="filter-pill" data-filter="anime" role="tab" aria-selected="false">Клипы и Аниме</button>
+        </div>
+
+        <!-- Wide 16:9 Grid -->
+        <div class="work-grid-wide" id="work-grid-wide"></div>
+
+        <!-- Vertical 9:16 AI Editorial Feature Grid -->
+        <div class="work-grid-vertical" id="work-grid-vertical"></div>
+
+        <!-- Non-AI Montage Shorts Showcase -->
+        <div class="montage-block" id="montage-block" hidden>
+          <div class="montage-divider">
+            <div>
+              <span class="eyebrow">МОНТАЖ SHORTS &amp; REELS · БЕЗ ИИ</span>
+              <h3 class="montage-heading">Коммерческий монтаж вертикальных роликов</h3>
+            </div>
+            <p class="montage-sub">Примеры чистого монтажа и моушн-графики — говорящая голова, сплит-скрин, инфографика, коллаж и B-roll без AI-генерации.</p>
+          </div>
+          <div class="work-grid-montage" id="work-grid-montage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / CAPABILITIES -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">02 / ФОРМАТЫ</span>
+            <h2 class="section-title">Что мы создаём</h2>
+          </div>
+          <p class="section-desc">Закрываем полный цикл: от идеи и визуального стиля до финального мастеринга звука.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9l5 3-5 3V9z" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <h3>Реклама брендов и товаров</h3>
+            <p>Фотореалистичные ролики уровня ТВ-съёмки и люксовая предметка для брендов, стартапов, Wildberries и Ozon — без аренды студий и актёров.</p>
+            <span class="service-meta">16:9 · 9:16 · Интеграция товара</span>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg>
+            </div>
+            <h3>Вирусные Reels, Shorts и FOOH</h3>
+            <p>Ролики со сломом четвёртой стены, «невозможной» уличной 3D-рекламой и мгновенным визуальным хуком в первые 1.5 секунды.</p>
+            <span class="service-meta">9:16 · Высокое удержание</span>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Клипы, аниме и 3D-экшен</h3>
+            <p>Музыкальные клипы, сниппеты, игровые синематики и аниме-экшен с монтажом до миллисекунды в биты, вспышками и киношной типографикой.</p>
+            <span class="service-meta">Синхрон в биты · Сакуга VFX</span>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3>Озвучка, музыка и звук</h3>
+            <p>Записываем глубокую дикторскую речь, пишем оригинальную музыку под ритм и сводим живые звуковые эффекты (фоли) до -14 LUFS.</p>
+            <span class="service-meta">RU / EN голос · Авторский саундтрек</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIPELINE / WHY NO AI SLOP -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">03 / ПРОЦЕСС</span>
+            <h2 class="section-title">Почему кадры не «плывут»</h2>
+          </div>
+          <p class="section-desc">Прозрачный продакшн-пайплайн с согласованием на ключевых точках — вы видите стиль ещё до финальной анимации.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>Идея и раскадровка</h3>
+            <p>Разбираем вашу цель и аудиторию, пишем сценарий, подбираем референсы и раскладываем ролик на точные планы и тайминги.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>Мастер-кадры 2K</h3>
+            <p>Фиксируем единое лицо героя, одежду, локацию или ваш реальный товар на стартовых 2K-кадрах. Вы утверждаете визуал до старта анимации.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>Генерация и QC</h3>
+            <p>Оживляем каждую сцену, отсматриваем каждый дубль покадрово и перегенерируем всё, где проскочил хоть один лишний палец или сбой физики.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">04</span>
+            <h3>Монтаж и мастеринг</h3>
+            <p>Режем в точные биты музыки, делаем киношный цветокор, титры, накладываем озвучку и живые эффекты. Сдаём готовый 1080p / 4K мастер.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">04 / СТОИМОСТЬ</span>
+            <h2 class="section-title">Тарифы и пакеты</h2>
+          </div>
+          <p class="section-desc">Прозрачные рамки под любую задачу — точную смету и сроки назовём за 15 минут после обсуждения идеи.</p>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">05 / ВОПРОСЫ</span>
+            <h2 class="section-title">Частые вопросы</h2>
+          </div>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <span class="eyebrow">НАЧАТЬ ПРОЕКТ</span>
+          <h2 class="cta-title">Сделаем ролик, который <span class="text-accent">запомнят с первой секунды</span></h2>
+          <p class="cta-sub">Напишите в Telegram — расскажите о продукте или скиньте референс, и мы бесплатно накидаем концепцию под вашу задачу.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn btn-primary btn-lg js-tg-cta" target="_blank" rel="noopener">
+              <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.5-1.7-1.4-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.6c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l2.7-14.3z"/></svg>
+              <span>Написать в Telegram</span>
+            </a>
+            <button class="btn btn-glass btn-lg" id="copy-tg-btn" type="button">
+              <span id="copy-tg-label">Скопировать @Telegram</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span data-bind="brandName">FRAMEZERO</span>
+        <span class="footer-copy">© 2026 · AI Video Production</span>
+      </div>
+      <div class="footer-links">
+        <a href="#work">Портфолио</a>
+        <a href="#pricing">Цены</a>
+        <a href="#" class="js-tg-cta" target="_blank" rel="noopener">Telegram ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULLSCREEN CINEMA LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lightbox-backdrop" id="lb-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <div class="lb-meta-head">
+          <span class="lb-badge" id="lb-badge">16:9 · FULL HD</span>
+          <h3 id="lb-title">Project Title</h3>
+        </div>
+        <div class="lb-controls">
+          <button class="lb-icon-btn" id="lb-prev" aria-label="Предыдущий ролик" title="Предыдущий (←)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="lb-icon-btn" id="lb-next" aria-label="Следующий ролик" title="Следующий (→)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+          <button class="lb-icon-btn lb-close" id="lb-close" aria-label="Закрыть плеер" title="Закрыть (Esc)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage" id="lb-stage">
+        <video id="lb-video" controls playsinline preload="metadata"></video>
+      </div>
+
+      <div class="lightbox-footer">
+        <div class="lb-info">
+          <p id="lb-summary"></p>
+          <div class="lb-tags" id="lb-tags"></div>
+        </div>
+        <a href="#" class="btn btn-primary" id="lb-order-btn" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6c.3-1.2-.5-1.7-1.4-1.3L2.8 10.1c-1.2.5-1.2 1.2-.2 1.5l4.5 1.4 10.5-6.6c.5-.3.9-.1.6.2l-8.5 7.7-.3 4.6c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l2.7-14.3z"/></svg>
+          <span>Хочу похожий ролик</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
